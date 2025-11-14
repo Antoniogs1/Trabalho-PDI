@@ -1,0 +1,7 @@
+imageio==2.36.0
+matplotlib==3.10.7
+numpy>=1.23.0,<1.25.0
+opencv_contrib_python==4.10.0.84
+Pillow==9.0.1
+rembg==2.0.67
+scipy==1.8.0
